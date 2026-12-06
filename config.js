@@ -34,6 +34,10 @@ window.SH_CONFIG = {
         "label": "Yayasan"
       },
       {
+        "u": "panitia",
+        "label": "Panitia Ujian"
+      },
+      {
         "u": "admin.demo",
         "label": "Administrator"
       }
